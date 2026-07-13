@@ -1,0 +1,2 @@
+Add your resume PDF here as `public/resume.pdf`.
+The Navbar and Hero "Download Resume" buttons already link to /resume.pdf.
