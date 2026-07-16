@@ -5,10 +5,10 @@ export const profile = {
   location: "Mysuru, Karnataka, India",
   about:
     "I am a Computer Science graduate passionate about software engineering, Python development, AI, and Machine Learning. I enjoy solving real-world problems through technology and continuously improving my technical skills. I have hands-on experience developing machine learning and web applications and am looking for opportunities where I can contribute, learn, and grow as a software engineer.",
-  email: "your.email@example.com",
-  phone: "+91 00000 00000",
-  linkedin: "https://linkedin.com/in/your-profile",
-  github: "https://github.com/your-username",
+  email: "https://mail.google.com/mail/?view=cm&fs=1&to=sachi2k3@gmail.com%40gmail.com",
+  phone: "+91 84949 85496",
+  linkedin: "https://www.linkedin.com/in/sachin-k-b-b54931292/",
+  github: "https://github.com/SACHIN-K-B",
   resumeUrl: "/resume.pdf",
 };
 

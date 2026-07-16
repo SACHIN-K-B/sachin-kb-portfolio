@@ -27,9 +27,7 @@ export default function About() {
             <div className="glass-strong relative overflow-hidden rounded-[2rem] p-3">
               <div className="flex aspect-[4/5] w-full items-center justify-center overflow-hidden rounded-[1.5rem] bg-gradient-to-br from-primary/10 to-accent/10">
                 {/* Replace with your profile photo: public/images/profile.jpg */}
-                <img
-                  src="/images/profile-placeholder.svg"
-                  alt={profile.name}
+                <img src="/images/profile.jpeg" alt="Sachin K B" 
                   className="h-full w-full object-cover"
                 />
               </div>

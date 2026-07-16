@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 import { Github, Linkedin, Mail, ArrowDown } from "lucide-react";
 import { heroCode, profile } from "@/lib/data";
 
-const ROLES = ["Aspiring Software Engineer", "Python Developer", "Machine Learning Enthusiast"];
+const ROLES = ["Aspirings Software Engineer", "Python Developer", "Machine Learning Enthusiast"];
 
 function useTypedRoles() {
   const [text, setText] = useState("");
@@ -93,7 +93,7 @@ export default function Hero() {
             <span className="text-gradient">{profile.name}</span>
           </h1>
 
-          <div className="mt-4 h-8 font-mono text-lg text-ink-soft sm:text-xl">
+          <div className="mt-4 h-19 font-mono text-lg text-ink-soft sm:text-xl">
             <span>{typedRole}</span>
             <span className="ml-1 inline-block w-[2px] animate-blink bg-primary align-middle">
               &nbsp;
